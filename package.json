@@ -1,0 +1,24 @@
+{
+  "name": "geo_monitor",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "mapbox-exif-layer": "^1.3.2",
+    "mapbox-gl-esri-sources": "^0.0.7",
+    "maplibre-gl": "^5.24.0",
+    "maplibre-gl-basemaps": "^0.1.3",
+    "maplibre-gl-layer-manager": "^0.1.0"
+  },
+  "devDependencies": {
+    "vite": "^8.1.3"
+  }
+}

@@ -1,0 +1,16 @@
+dask
+geopandas
+h5py
+httpx
+Jinja2
+netCDF4
+numpy
+pandas
+rasterio
+Requests
+Shapely
+skyfield
+SQLAlchemy
+websockets
+xarray
+fastapi
